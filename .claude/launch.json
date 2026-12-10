@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "office",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "tools/office-status.py",
+        "--serve",
+        "--port",
+        "8767"
+      ],
+      "port": 8767
+    }
+  ]
+}

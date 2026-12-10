@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Signing in</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:48px auto;padding:0 16px;color:#222}.muted{color:#666;font-size:14px}</style></head>
+<body><main>
+<h1>Finishing sign-in</h1>
+<p id="msg">Handing the sign-in back to the posting tool on this computer…</p>
+<p class="muted">This page only passes TikTok's one-time sign-in code to the posting tool running on the owner's own computer (localhost:8768). Nothing is stored here.</p>
+<script>
+(function () {
+  var q = new URLSearchParams(window.location.search);
+  var msg = document.getElementById("msg");
+  if (q.get("error")) {
+    msg.textContent = "TikTok sign-in was not completed (" + q.get("error") + "). You can close this page.";
+    return;
+  }
+  if (!q.get("code")) {
+    msg.textContent = "No sign-in code found. Start the sign-in again: python3 tools/post-tiktok.py auth";
+    return;
+  }
+  var out = new URLSearchParams();
+  ["code", "state", "scopes"].forEach(function (k) { if (q.get(k) !== null) out.set(k, q.get(k)); });
+  window.location.replace("http://localhost:8768/callback?" + out.toString());
+})();
+</script>
+</main></body></html>

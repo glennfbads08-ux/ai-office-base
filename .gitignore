@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+brain/.obsidian/workspace*
+*.pem
+*.key
+credentials*.json
+token*.json
+.claude/settings.local.json
+# /setup adds a line `brain` here after it moves the brain out (the brain then gets its own private repo)
+# Personal notes you don't want in git: uncomment the lines you need
+# brain/00-Core/about-me.md
+# brain/08-Inbox/
+# brain/10-Office/state/
+__pycache__/
+
+office/live.json
+office/.live.lock
+office/live.tmp
+office/status.json
+office/status.js
