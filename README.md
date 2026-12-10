@@ -9,9 +9,9 @@ Built on [O2San Base Install](https://github.com/elronnaranja/O2San-Base-Install
 2. Open that folder in Claude Code (desktop app: Code tab → choose folder) and say yes to trust it.
 3. Paste:
 ```
-Install my AI office in this folder from REPO_URL (copy every file into this folder, not a subfolder), then run /setup.
+Install my AI office in this folder from https://github.com/glennfbads08-ux/ai-office-base (copy every file into this folder, not a subfolder), then run /setup.
 ```
-**With a terminal instead:** `git clone REPO_URL "My AI Office"`, open the folder in Claude Code and type `/setup`.
+**With a terminal instead:** `git clone https://github.com/glennfbads08-ux/ai-office-base "My AI Office"`, open the folder in Claude Code and type `/setup`.
 
 `/setup` takes about 5 minutes: you name your office and your Chief, pick which agents to keep, and the Chief saves who you are and your rules. It also moves the brain (your notes) out of the office into its own `My AI Brain` folder next to it and leaves a link behind. Open `My AI Brain` in Obsidian ("Open folder as vault").
 
